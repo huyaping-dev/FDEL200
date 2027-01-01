@@ -1,0 +1,4 @@
+project_id      = "your-gcp-project"
+region          = "us-central1"
+image           = "us-central1-docker.pkg.dev/your-gcp-project/meeting-action-agent/agent:latest"
+invoker_members = ["user:you@example.com"]

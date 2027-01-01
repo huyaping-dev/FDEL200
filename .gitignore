@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 .adk/
 .pytest_cache/
+data/
+logs/
+outbox/
+.terraform/
+*.tfstate*
+terraform.tfvars

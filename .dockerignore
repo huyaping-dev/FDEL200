@@ -1,0 +1,12 @@
+.venv/
+.env
+data/
+logs/
+outbox/
+evals/
+tests/
+samples/
+deploy/
+.git/
+__pycache__/
+*.pyc
